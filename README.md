@@ -1,30 +1,42 @@
 # Koala Sampler Skins for 13-inch iPad
 
-Five hardware-inspired backgrounds for Koala Sampler. Designed for the **13-inch iPad Pro (M4)** in **full-screen portrait**, each skin is a **2064 × 2752 px PNG**.
+Ten hardware-inspired backgrounds (5 portrait + 5 wide) and their 10 editable Blender source files for Koala Sampler. Designed for the **13-inch iPad Pro (M4)** in both **full-screen portrait (`2064 × 2752 px`, 4 × 4 pads)** and **full-screen landscape / wide (`2752 × 2064 px`, 2 × 8 pads)**.
 
-**[Download all five skins (.zip)](https://github.com/jvisualschool/KoalaSamplerSkin/releases/latest/download/Koala-Sampler-Skins-iPad-13.zip)** | [한국어 README](README.ko.md)
+**[Download all 10 skins (.zip)](https://github.com/jvisualschool/KoalaSamplerSkin/releases/latest/download/Koala-Sampler-Skins-iPad-13.zip)** | **[Download all 10 Blender files (.zip)](https://github.com/jvisualschool/KoalaSamplerSkin/releases/latest/download/Koala-Sampler-Blender-Sources.zip)** | [한국어 README](README.ko.md)
+
+### Portrait (4 × 4 pads · `2064 × 2752 px`)
 
 ![Five portrait skins, from the gray and orange EP-133 to the silver Syntakt e25](images/five-ipad-skins.jpg)
 
-## Choose a skin
+### Wide / Landscape (2 × 8 pads · `2752 × 2064 px`)
+
+![Five wide landscape skins, from the gray and orange EP-133 to the silver Syntakt e25](images/five-ipad-skins-wide.jpg)
+
+## Choose a skin & Blender source
 
 The skins appear from left to right in the same order as the table.
 
-| Instrument | Details to look for | Original PNG |
-| --- | --- | --- |
-| Teenage Engineering EP-133 K.O. II | Gray case, orange controls and a segmented display | [EP-133](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/EP-133.png) |
-| Akai MPC Sample | Ivory faceplate, speaker grille and a waveform display | [MPC Sample](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/MPC-Sample.png) |
-| Akai MPC One+ | Red enclosure and black pads with white numbers | [MPC One+](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/MPC-One-Plus.png) |
-| Torso Electronics S-4 | Charcoal panel, silver-gray controls and color-coded pad lights | [Torso S-4](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/Torso-S4.png) |
-| Elektron Syntakt e25 Remix Edition | Brushed silver panel, gray keycaps and red accents | [Syntakt e25](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/Syntakt-e25.png) |
+| Instrument | Details to look for | Portrait PNG | Wide PNG | Blender (Portrait) | Blender (Wide) |
+| --- | --- | --- | --- | --- | --- |
+| Teenage Engineering EP-133 K.O. II | Gray case, orange controls and a segmented display | [EP-133](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/EP-133.png) | [EP-133 Wide](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/EP-133-Wide.png) | [.blend](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/blend/EP-133.blend) | [-Wide.blend](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/blend/EP-133-Wide.blend) |
+| Akai MPC Sample | Ivory faceplate, speaker grille and a waveform display | [MPC Sample](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/MPC-Sample.png) | [MPC Sample Wide](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/MPC-Sample-Wide.png) | [.blend](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/blend/MPC-Sample.blend) | [-Wide.blend](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/blend/MPC-Sample-Wide.blend) |
+| Akai MPC One+ | Red enclosure and black pads with white numbers | [MPC One+](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/MPC-One-Plus.png) | [MPC One+ Wide](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/MPC-One-Plus-Wide.png) | [.blend](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/blend/MPC-One-Plus.blend) | [-Wide.blend](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/blend/MPC-One-Plus-Wide.blend) |
+| Torso Electronics S-4 | Charcoal panel, silver-gray controls and color-coded pad lights | [Torso S-4](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/Torso-S4.png) | [Torso S-4 Wide](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/Torso-S4-Wide.png) | [.blend](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/blend/Torso-S4.blend) | [-Wide.blend](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/blend/Torso-S4-Wide.blend) |
+| Elektron Syntakt e25 Remix Edition | Brushed silver panel, gray keycaps and red accents | [Syntakt e25](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/Syntakt-e25.png) | [Syntakt e25 Wide](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/skins/Syntakt-e25-Wide.png) | [.blend](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/blend/Syntakt-e25.blend) | [-Wide.blend](https://raw.githubusercontent.com/jvisualschool/KoalaSamplerSkin/main/blend/Syntakt-e25-Wide.blend) |
 
 ## How to use a skin
 
 1. On your iPad, open one of the original PNGs above and save it to **Photos**. If you downloaded the ZIP, tap it in **Files** to unpack it, open the PNG you want, then tap **Share → Save Image**.
-2. Hold the iPad in portrait and open Koala full screen. Go to **Menu → Settings → Extras → Background → Choose** and select the image.
-3. Set **Background Effect → None** to keep the artwork aligned. Open **Sample** or **Sequence** to play the 4 × 4 pad grid.
+2. Hold the iPad in portrait (for standard PNGs) or landscape (for `-Wide.png`) and open Koala full screen. Go to **Menu → Settings → Extras → Background → Choose** and select the image.
+3. Set **Background Effect → None** to keep the artwork aligned. Open **Sample** or **Sequence** to play the 4 × 4 (portrait) or 2 × 8 (landscape) pad grid.
 
 The knobs, LEDs and small hardware displays are part of the artwork. Koala draws its own controls, sample waveforms and effects over the background. [Koala’s tablet settings guide](https://manual.koalasampler.com/tablet/8-settings/)
+
+## Blender source files
+
+All ten `.blend` files live in the [`blend/`](blend/) directory (created in Blender 5.3). Each file contains two scenes:
+- **Hardware**: a photo-based front-panel study of the original hardware.
+- **iPad 13 M4** / **iPad 13 M4 Wide**: the Koala-aligned orthographic layout with editable enclosure, knobs, keycaps, glowing displays, LEDs, and curve-based pad numerals (`06  |  Pad numerals and play icons`).
 
 ## What is Koala Sampler?
 
@@ -32,13 +44,13 @@ Koala Sampler is a music app by Elf Audio. Record a sound through the microphone
 
 ## Why I made these
 
-I wanted to open Koala on my iPad and recognize the hardware before playing a single pad. The orange knob on the EP-133 and the finish on the silver Syntakt do a lot of that work. I kept those details and moved the hardware controls around Koala’s playing surface, so a beat can be played in the same place on all five skins.
+I wanted to open Koala on my iPad and recognize the hardware before playing a single pad. The orange knob on the EP-133 and the finish on the silver Syntakt do a lot of that work. I kept those details and moved the hardware controls around Koala’s playing surface, so a beat can be played in the same place on all five skins—whether holding the iPad vertically or horizontally.
 
 ## How I made them
 
-### From the hardware to a portrait layout
+### From the hardware to portrait and wide layouts
 
-I modeled each instrument from front-panel photos in Blender, then built a second layout around Koala’s screen. In the EP-133 study below, the hardware model is on the left. On the right, the speaker and display still identify the instrument, while the lower half now fits Koala’s sixteen pads. [See all five hardware models](images/hardware-fronts.jpg)
+I modeled each instrument from front-panel photos in Blender, then built portrait (`468 × 624` grid) and wide landscape (`624 × 468` grid) layouts around Koala’s screen. In the EP-133 study below, the hardware model is on the left. On the right, the speaker and display still identify the instrument, while the lower half now fits Koala’s sixteen pads. [See all five hardware models](images/hardware-fronts.jpg)
 
 ![Two Blender models of the EP-133 side by side, showing the original front-panel layout and the portrait adaptation](images/ep-133-blender-study.jpg)
 
@@ -50,6 +62,8 @@ I drew the numbers 1–16 and the little play triangles as curves in Blender. Ea
 
 ### Checking the fit against Koala
 
-I overlaid captures of **Sample**, **Sequence** and **Perform** on each render to check the pad centers, the eight sequence slots and the effects area. The rows below show those three overlays in order.
+I overlaid captures of **Sample**, **Sequence** and **Perform** on each render to check the pad centers, the eight sequence slots and the effects area.
 
-![A fit study with Koala’s Sample, Sequence and Perform screens in three rows across all five skins](images/koala-fit-study.jpg)
+![A fit study with Koala’s Sample, Sequence and Perform screens in three rows across all five portrait skins](images/koala-fit-study.jpg)
+
+![A fit study with Koala’s landscape Sequence screen across all five wide skins](images/koala-fit-study-wide.jpg)
